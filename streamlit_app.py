@@ -24,21 +24,11 @@ st.title("🚲 周邊 YouBike 2.0 即時車位地圖")
 # 👤 學生個人資訊設定 (側邊欄)
 # ==========================================
 st.sidebar.header("📋 學生個人資訊")
-student_class = st.sidebar.text_input(
-    "班級", value=DEFAULT_STUDENT_CLASS, help="請輸入您的班級"
-)
-student_id = st.sidebar.text_input(
-    "學號", value=DEFAULT_STUDENT_ID, help="請輸入您的學號"
-)
-student_name = st.sidebar.text_input(
-    "姓名", value=DEFAULT_STUDENT_NAME, help="請輸入您的姓名"
-)
-student_interests = st.sidebar.text_input(
-    "興趣", value=DEFAULT_STUDENT_INTERESTS, help="請輸入您的興趣"
-)
-student_skills = st.sidebar.text_input(
-    "專長", value=DEFAULT_STUDENT_SKILLS, help="請輸入您的專長"
-)
+student_class = st.sidebar.text_input("班級", value=DEFAULT_STUDENT_CLASS)
+student_id = st.sidebar.text_input("學號", value=DEFAULT_STUDENT_ID)
+student_name = st.sidebar.text_input("姓名", value=DEFAULT_STUDENT_NAME)
+student_interests = st.sidebar.text_input("興趣", value=DEFAULT_STUDENT_INTERESTS)
+student_skills = st.sidebar.text_input("專長", value=DEFAULT_STUDENT_SKILLS)
 
 # 顯示個人名片
 st.info(
